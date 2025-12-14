@@ -2999,23 +2999,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\alex\\.nuget\\packages\\": {},
+    "C:\\Users\\alexv\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\alex\\Documents\\Projects\\To-Do-List\\TodoListApi\\TodoListApi.csproj",
+      "projectUniqueName": "C:\\Users\\alexv\\Documents\\Projects\\todo-fullstack-net-js\\TodoListApi\\TodoListApi.csproj",
       "projectName": "TodoListApi",
-      "projectPath": "C:\\Users\\alex\\Documents\\Projects\\To-Do-List\\TodoListApi\\TodoListApi.csproj",
-      "packagesPath": "C:\\Users\\alex\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\alex\\Documents\\Projects\\To-Do-List\\TodoListApi\\obj\\",
+      "projectPath": "C:\\Users\\alexv\\Documents\\Projects\\todo-fullstack-net-js\\TodoListApi\\TodoListApi.csproj",
+      "packagesPath": "C:\\Users\\alexv\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\alexv\\Documents\\Projects\\todo-fullstack-net-js\\TodoListApi\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\alex\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\alexv\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -3082,7 +3082,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
